@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">offpost</string>
+    <string name="status_idle">Idle</string>
+    <string name="status_running">Running</string>
+    <string name="btn_start">Start Mesh</string>
+    <string name="btn_stop">Stop Mesh</string>
+    <string name="btn_send">Send</string>
+    <string name="hint_message">Enter message…</string>
+    <string name="label_node_id">Node ID: </string>
+    <string name="label_neighbors">Neighbors: 0</string>
+    <string name="nav_drawer_open">Open navigation drawer</string>
+    <string name="nav_drawer_close">Close navigation drawer</string>
+</resources>

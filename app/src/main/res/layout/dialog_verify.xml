@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:background="#1E1E2E">
+
+        <!-- Title -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Verify identity"
+            android:textColor="#FFFFFF"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp" />
+
+        <!-- Description -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Compare the safety number with the other device, or scan their QR code. If they match, this session is authenticated and secure."
+            android:textColor="#AAAACC"
+            android:textSize="13sp"
+            android:lineSpacingMultiplier="1.4"
+            android:layout_marginBottom="20dp" />
+
+        <!-- QR code -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="YOUR IDENTITY QR"
+            android:textColor="#6666AA"
+            android:textSize="11sp"
+            android:letterSpacing="0.08"
+            android:layout_marginBottom="8dp" />
+
+        <ImageView
+            android:id="@+id/ivQrCode"
+            android:layout_width="200dp"
+            android:layout_height="200dp"
+            android:layout_gravity="center_horizontal"
+            android:background="#1D1D2B"
+            android:padding="4dp"
+            android:layout_marginBottom="6dp"
+            android:contentDescription="Identity QR code" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Let the other party scan this code"
+            android:textColor="#6666AA"
+            android:textSize="12sp"
+            android:gravity="center"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Safety number -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="SAFETY NUMBER"
+            android:textColor="#6666AA"
+            android:textSize="11sp"
+            android:letterSpacing="0.08"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/tvSafetyNumber"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#0F0F18"
+            android:padding="16dp"
+            android:textColor="#DDDDF0"
+            android:textSize="24sp"
+            android:fontFamily="monospace"
+            android:gravity="center"
+            android:letterSpacing="0.1"
+            android:layout_marginBottom="8dp"
+            android:text="— — — —" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Compare this with the other device. Both must match exactly."
+            android:textColor="#6666AA"
+            android:textSize="12sp"
+            android:lineSpacingMultiplier="1.4"
+            android:layout_marginBottom="20dp" />
+
+        <!-- Scan button -->
+        <Button
+            android:id="@+id/btnScanQr"
+            style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="Scan partner's QR code"
+            android:textColor="#4F8CFF"
+            android:backgroundTint="#1A2A4A"
+            android:layout_marginBottom="10dp"
+            app:strokeColor="#4F8CFF"
+            app:strokeWidth="1dp" />
+
+        <!-- Result banner (hidden by default) -->
+        <TextView
+            android:id="@+id/tvVerifyResult"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="14dp"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:visibility="gone"
+            android:layout_marginBottom="10dp" />
+
+        <!-- Mark verified manually -->
+        <Button
+            android:id="@+id/btnMarkVerified"
+            style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="✓  Safety numbers match — mark as verified"
+            android:textColor="#3ECF8E"
+            android:backgroundTint="#0F2A1E"
+            app:strokeColor="#3ECF8E"
+            app:strokeWidth="1dp" />
+
+    </LinearLayout>
+</ScrollView>

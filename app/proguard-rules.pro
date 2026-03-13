@@ -1,0 +1,2 @@
+-keep class com.southernstorm.noise.** { *; }
+-dontwarn com.southernstorm.noise.**

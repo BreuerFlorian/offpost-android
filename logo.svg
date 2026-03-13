@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="120" height="120">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7B61FF"/>
+      <stop offset="100%" stop-color="#3700B3"/>
+    </linearGradient>
+  </defs>
+  <!-- Background -->
+  <circle cx="100" cy="100" r="100" fill="url(#bg)"/>
+  <!-- Mesh connection lines -->
+  <line x1="100" y1="58" x2="60" y2="132" stroke="white" stroke-width="4" stroke-opacity="0.6"/>
+  <line x1="100" y1="58" x2="140" y2="132" stroke="white" stroke-width="4" stroke-opacity="0.6"/>
+  <line x1="60" y1="132" x2="140" y2="132" stroke="white" stroke-width="4" stroke-opacity="0.6"/>
+  <!-- Radio waves above top node -->
+  <path d="M83,50 Q100,35 117,50" fill="none" stroke="white" stroke-width="4" stroke-opacity="0.9" stroke-linecap="round"/>
+  <path d="M73,40 Q100,20 127,40" fill="none" stroke="white" stroke-width="3.5" stroke-opacity="0.5" stroke-linecap="round"/>
+  <!-- Mesh nodes -->
+  <circle cx="100" cy="58" r="13" fill="white"/>
+  <circle cx="60" cy="132" r="11" fill="white" fill-opacity="0.85"/>
+  <circle cx="140" cy="132" r="11" fill="white" fill-opacity="0.85"/>
+</svg>
